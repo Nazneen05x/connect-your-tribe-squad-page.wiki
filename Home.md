@@ -1,7 +1,7 @@
- CONNECT-YOUR-TRIBE-SQUAD-PAGE 
+#  CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
 
 
-## Definitions of done
+## Definitions of done  ✅
 * Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
 * Je squad page is online gepubliceerd
 * Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
