@@ -1,4 +1,4 @@
-# Week 2: SPRINT 7 - CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
+# Week 2: SPRINT 7 - CONNECT-YOUR-TRIBE-SQUAD-PAGE 
 ## Maandag 13/02/2023  ✍️
 
 ## Ideegeneratie 💡
