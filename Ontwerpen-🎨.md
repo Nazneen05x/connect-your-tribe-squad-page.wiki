@@ -1,6 +1,8 @@
 ## Maandag 13/02/2023  ✍️
 
 ## Ideegeneratie 💡
+<img src="https://user-images.githubusercontent.com/112861261/218765125-e0f323c3-e5a4-4f6a-8035-6671a8331a89.jpeg" width="700">
+
 ## Schetsen✏️
 
 <img src="https://user-images.githubusercontent.com/112861261/218744811-8c1e9f36-e05b-42f4-9f2b-dd8037576bce.jpg" width="400">
