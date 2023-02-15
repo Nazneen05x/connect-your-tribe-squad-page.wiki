@@ -16,6 +16,6 @@
 <img src="https://user-images.githubusercontent.com/112861261/218793150-7eb845a6-bc54-4af9-86be-56c26ff13075.jpg" width="500">
 
 ## Figma 🖼️
-<img width="570" alt="Schermafbeelding 2023-02-15 om 17 10 18" src="https://user-images.githubusercontent.com/112861261/219085056-feb0fa80-c445-4deb-8b6d-09af9a77da65.png">
+<img width="470" alt="Schermafbeelding 2023-02-15 om 17 10 18" src="https://user-images.githubusercontent.com/112861261/219085056-feb0fa80-c445-4deb-8b6d-09af9a77da65.png">
 
-<img width="570" alt="Schermafbeelding 2023-02-15 om 17 08 47" src="https://user-images.githubusercontent.com/112861261/219084755-86db93d1-acf7-4375-b6ba-61ad02cce2ad.png">
+<img width="470" alt="Schermafbeelding 2023-02-15 om 17 08 47" src="https://user-images.githubusercontent.com/112861261/219084755-86db93d1-acf7-4375-b6ba-61ad02cce2ad.png">
