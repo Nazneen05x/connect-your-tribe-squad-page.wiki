@@ -22,3 +22,6 @@
 
 ## Woensdag 15/02/2023  ✍️
 
+## Schetsen bespreking✏️
+<img src="https://user-images.githubusercontent.com/112861261/219089243-4ba0adee-ccae-4c05-aecc-46953d656bb7.png" width="800">
+
