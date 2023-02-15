@@ -1,4 +1,4 @@
-## Week 2: CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
+## WEEK 2: CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
 ## Maandag 13/02/2023  ✍️
 
 ## Ideegeneratie 💡
