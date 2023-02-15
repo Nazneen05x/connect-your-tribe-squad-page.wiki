@@ -1,4 +1,4 @@
-## Week 2: SPRINT 7 - CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
+## Week 2: CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
 ## Maandag 13/02/2023  ✍️
 
 ## Ideegeneratie 💡
@@ -19,3 +19,6 @@
 <img width="470" alt="Schermafbeelding 2023-02-15 om 17 10 18" src="https://user-images.githubusercontent.com/112861261/219085056-feb0fa80-c445-4deb-8b6d-09af9a77da65.png">
 
 <img width="470" alt="Schermafbeelding 2023-02-15 om 17 08 47" src="https://user-images.githubusercontent.com/112861261/219084755-86db93d1-acf7-4375-b6ba-61ad02cce2ad.png">
+
+## Woensdag 15/02/2023  ✍️
+
