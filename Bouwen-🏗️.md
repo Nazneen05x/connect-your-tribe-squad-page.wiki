@@ -2,3 +2,5 @@
 
 ## Woensdag 15/02/2023 ✍️
 ## Stappenplan 🗒️
+
+## Donderdag 16/02/2023 ✍️
