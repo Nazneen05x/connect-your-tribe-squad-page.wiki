@@ -5,4 +5,4 @@
 
 ## Donderdag 16/02/2023 ✍️
 ## Mobile first📱
-<img src="https://user-images.githubusercontent.com/112861261/219885340-65473955-0dfd-4106-abe4-49efa0393434.jpeg)
+<img src="https://user-images.githubusercontent.com/112861261/219885340-65473955-0dfd-4106-abe4-49efa0393434.jpeg" width="500">
