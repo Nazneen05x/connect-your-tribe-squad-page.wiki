@@ -11,3 +11,5 @@
 ## CSS 🎨
 
 ## JS 👩🏾‍💻
+
+## WEEK 3: CONNECT-YOUR-TRIBE-SQUAD-PAGE 🗣️
