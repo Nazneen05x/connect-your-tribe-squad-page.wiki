@@ -11,5 +11,7 @@
 ## CSS 🎨
 
 ## JS 👩🏾‍💻
+<img src="https://user-images.githubusercontent.com/112861261/219945536-762a4967-d3ca-4071-8e67-d2d03f34c94e.jpeg" width="500">
+
 
 ## WEEK 3: CONNECT-YOUR-TRIBE-SQUAD-PAGE 🗣️
