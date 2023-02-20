@@ -20,3 +20,5 @@
 
 
 ## WEEK 3: CONNECT-YOUR-TRIBE-SQUAD-PAGE 🗣️
+
+## Maandag 20/02/2023 ✍️
