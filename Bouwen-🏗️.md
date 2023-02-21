@@ -22,3 +22,18 @@
 ## WEEK 3: CONNECT-YOUR-TRIBE-SQUAD-PAGE 🗣️
 
 ## Maandag 20/02/2023 ✍️
+
+## Tablet ⌨️
+
+## Head.ejs 📄
+
+
+<img src="https://user-images.githubusercontent.com/112861261/220299454-ab188660-fff7-413f-8645-d4c2069875e5.jpeg" width="500">
+
+
+## CSS (media query) 🎨
+
+<img src="https://user-images.githubusercontent.com/112861261/220301501-91b00a16-1907-457c-836e-0701328da939.jpeg" width="500">
+
+<img src="https://user-images.githubusercontent.com/112861261/220301538-9e692dae-b56a-4b11-a3fa-88dd69e41e90.jpeg" width="500">
+
