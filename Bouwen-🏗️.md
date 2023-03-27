@@ -5,6 +5,13 @@
 
 ## Donderdag 16/02/2023 ✍️
 ## Mobile first📱
+Ik heb besloten om eerst de mobiele versie te maken en daarna de tablet en desktop versie. Ik  heb deze keuze gemaakt, omdat de mobiele  versie makkelijker en sneller te maken is.
+
+Mijn ontwerp (project) bestaat uit verschillende pagina's, ik heb op dit moment alleen de voorpagina gemaakt. 
+
+Ik ben als eerst begonnen met alle content (goede basis) te implementeren in index.ejs. Daarna heb ik de content (goede basis) gestijld in CSS.
+
+
 ## EJS (HTML)📄
 <img src="https://user-images.githubusercontent.com/112861261/219885340-65473955-0dfd-4106-abe4-49efa0393434.jpeg" width="500">
 
