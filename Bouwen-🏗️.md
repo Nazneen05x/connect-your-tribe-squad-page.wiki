@@ -33,6 +33,7 @@ Ik ben als eerst begonnen met alle content (goede basis) te implementeren in ind
 
 ## Tablet ⌨️
 
+Vandaag ben ik begonnen met het maken van de tablet versie. Omdat mijn laptop naar de maak is. Ik heb een media query geïmplementeerd om zo alle content goed op hun plek te zetten en om het tablet versie te maken. 
 ## Head.ejs 📄
 
 
