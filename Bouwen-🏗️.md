@@ -46,3 +46,4 @@ Vandaag ben ik begonnen met het maken van de tablet versie. Omdat mijn laptop na
 
 <img src="https://user-images.githubusercontent.com/112861261/220301538-9e692dae-b56a-4b11-a3fa-88dd69e41e90.jpeg" width="500">
 
+## Maandag 22/02/2023 ✍️
