@@ -1,6 +1,7 @@
 ## WEEK 2: CONNECT-YOUR-TRIBE-SQUAD-PAGE 👥
 
 ## Woensdag 15/02/2023 ✍️
+We hadden vandaag les gehad over hoe je alle squad (members + info) kan weergeven op je pagina. Het was best overwhelming allemaal. Ik had al een ontwerp (idee), ik wist niet hoe ik moest beginnen betreft coderen. Dus heb ik Suus om hulp gevraagd. Ik heb haar mijn idee verteld, we hebben samen een kleine stappenplan gemaakt. Ik ben blij met het stappenplan nu weet ik hoe ik moet beginnen!
 ## Stappenplan 🗒️
 
 ## Donderdag 16/02/2023 ✍️
