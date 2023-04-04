@@ -5,6 +5,7 @@
 * [Bouwen 🏗️](https://github.com/Nazneen05x/connect-your-tribe-squad-page/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F)
 * [Integreren 🖊️](https://github.com/Nazneen05x/connect-your-tribe-squad-page/wiki/Integreren-%F0%9F%96%8A%EF%B8%8F)
 * [Testen 🧪](https://github.com/Nazneen05x/connect-your-tribe-squad-page/wiki/Testen-%F0%9F%A7%AA)
+* [🗣️ Code Design review](https://github.com/Nazneen05x/connect-your-tribe-squad-page/wiki/%F0%9F%97%A3%EF%B8%8F-Code-Design-review)
 
 
 ## Definitions of done  ✅
