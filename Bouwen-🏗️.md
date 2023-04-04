@@ -47,3 +47,13 @@ Vandaag ben ik begonnen met het maken van de tablet versie. Omdat mijn laptop na
 <img src="https://user-images.githubusercontent.com/112861261/220301538-9e692dae-b56a-4b11-a3fa-88dd69e41e90.jpeg" width="500">
 
 ## Final code 👩🏽‍💻
+
+> index.ejs: https://github.com/Nazneen05x/connect-your-tribe-squad-page/blob/main/views/index.ejs
+
+> all.ejs: https://github.com/Nazneen05x/connect-your-tribe-squad-page/blob/main/views/all.ejs
+
+> index.js: https://github.com/Nazneen05x/connect-your-tribe-squad-page/blob/main/index.js
+
+
+<img width="700" alt="Scherm­afbeelding 2023-04-04 om 22 30 58" src="https://user-images.githubusercontent.com/112861261/229913436-ad75f0d1-5f15-45a8-8a6a-c38eefc54ce9.png">
+
