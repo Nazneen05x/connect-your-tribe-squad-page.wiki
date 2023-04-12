@@ -76,8 +76,10 @@ Bekijk hier de isseus: https://github.com/Maaike0904/connect-your-tribe-squad-pa
 
 # Kampvuursessie 🔥:
 ## Vrijdag 24-02-2023 🗓️
-Vandaag hadden we Retrospect maar ook een reflecteert moment. Ik heb samen met Maaike en Ivar gereflecteerd op de afgelopen twee weken, hoe de samenwerking ging en eventueel verbeteringen voor de volgende keer. 
+Vandaag hadden we Retrospect maar ook een reflecteert moment. Ik heb samen met Maaike en Ivar gereflecteerd op de afgelopen twee weken, hoe de samenwerking ging en eventueel verbeteringen voor de volgende keer. Bekijk hieronder mijn gekregen feedback.
 
+
+<img src="https://user-images.githubusercontent.com/112861261/231550058-baf4170b-90d9-4379-8f85-28f6de67cf20.jpeg" width="400">
 
 
  
