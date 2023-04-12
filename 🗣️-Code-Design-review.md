@@ -95,3 +95,7 @@ Vandaag tijdens de Retrospect, hebben we onze gezamenlijke squad page gepresente
 <img src="https://user-images.githubusercontent.com/112861261/231506600-59603cb9-8a5a-49ac-8cfa-fbfb3449e379.jpeg" width="400">
 
 <img src="https://user-images.githubusercontent.com/112861261/231506636-7e9ee4b8-1553-4cbf-a4df-0581b1ab6ba3.jpeg" width="800">
+
+## Qr code  gemaakt en uitgeprint door Teamlead Ivar!
+
+<img src="https://user-images.githubusercontent.com/112861261/231552475-85bff0e6-c059-4caf-b985-00eb36a91369.jpeg" width="400">
