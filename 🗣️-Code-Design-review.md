@@ -2,7 +2,13 @@
 
 ## Vrijdag 17-02-2023 🗓️
 
-Ik heb van vandaag samen met Ivar en Marwa  een design review gedaan op mijn gemaakte squad page.
+Ik heb van vandaag samen met Ivar en Marwa een design review gedaan op mijn gemaakte squad page. We waren allemaal nog niet ver, dus we hebben  review gedaan, wat we op dit moment hadden gebouwd. 
+
+De onderdelen waarop we een Design Review moesten geven:
+1. Typografie
+2. Kleur
+3. Consistentie
+4. Hierarchie
 ## Issues 🗣️
 
 ## Issues verwerkt:
@@ -11,7 +17,9 @@ Ik heb van vandaag samen met Ivar en Marwa  een design review gedaan op mijn gem
 
 ## Ivar:
 
-> Bekijk hier:
+> Bekijk hier: https://github.com/IvarSchuyt/connect-your-tribe-squad-page/issues/1
+
+> Bekijk hier: https://github.com/IvarSchuyt/connect-your-tribe-squad-page/issues/2
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 17 44 20" src="https://user-images.githubusercontent.com/112861261/231513274-1232be80-6743-42b4-b2d9-5bfb7343253c.png">
 
@@ -20,7 +28,9 @@ Ik heb van vandaag samen met Ivar en Marwa  een design review gedaan op mijn gem
 
 ## Marwa:
 
-> Bekijk hier:
+> Bekijk hier:https://github.com/Marwaxhello/connect-your-tribe-squad-page/issues/1 
+
+> Bekijk hier: https://github.com/Marwaxhello/connect-your-tribe-squad-page/issues/3
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 17 47 32" src="https://user-images.githubusercontent.com/112861261/231513205-4a56ed00-5544-4a31-aaa0-44be68b40e9f.png">
 
@@ -29,6 +39,14 @@ Ik heb van vandaag samen met Ivar en Marwa  een design review gedaan op mijn gem
 
 
 ## Gekregen issues:
+
+> Bekijk hier: https://github.com/Nazneen05x/connect-your-tribe-squad-page/issues
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 17 54 17" src="https://user-images.githubusercontent.com/112861261/231514306-f1535f4d-de13-49ec-a0be-96034182fd62.png">
+
+# Squad page uitkiezen:
+
+# Kampvuursessie:
 
 # Retrospect 🚀:
 ## Vrijdag 24-02-2023 🗓️
