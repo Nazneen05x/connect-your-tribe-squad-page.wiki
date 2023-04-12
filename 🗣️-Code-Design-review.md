@@ -13,6 +13,19 @@ De onderdelen waarop we een Design Review moesten geven:
 
 ## Issues verwerkt:
 
+## Ivar/Marwa:
+> Bekijk hier: https://github.com/Nazneen05x/connect-your-tribe-squad-page/issues/1
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 18 56 41" src="https://user-images.githubusercontent.com/112861261/231529072-09d2f3fa-37d3-493b-90b1-1dde0e34844f.png">
+
+
+## Maaike:
+Ik had vrijdag (17-02-2023) pas later op de dag feedback gekregen van Maaike!
+> Bekijk hier: https://github.com/Nazneen05x/connect-your-tribe-squad-page/issues/6
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 18 57 11" src="https://user-images.githubusercontent.com/112861261/231529126-22d1a30e-0cf0-46c8-b901-184e6b269a14.png">
+
+
 ## Gegeven issues:
 
 ## Ivar:
