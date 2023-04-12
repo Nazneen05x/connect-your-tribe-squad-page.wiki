@@ -11,7 +11,7 @@ De onderdelen waarop we een Design Review moesten geven:
 4. Hierarchie
 ## Issues 🗣️
 
-## Verwerkte issues::
+## Verwerkte issues:
 
 ## Ivar/Marwa:
 > Bekijk hier: https://github.com/Nazneen05x/connect-your-tribe-squad-page/issues/1
